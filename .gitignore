@@ -1,0 +1,9 @@
+target/
+.DS_Store
+*.class
+*.war
+.env
+.env.*
+*.local.properties
+__pycache__/
+*.py[cod]
